@@ -6,7 +6,7 @@ Founding AI Engineer at Sylox, based in Pune, India. I build AI applications and
 
 ## Selected work
 
-**Memory limits in dlt's SQL Server loader.** A dlt user's large tables were killed for running out of memory (exit 137) on an 8 GB container ([dlt #3915](https://github.com/dlt-hub/dlt/issues/3915)). My [merged fix, #3947](https://github.com/dlt-hub/dlt/pull/3947), loads Parquet row groups one at a time. Later measurements found the deeper cause: `adbc_driver_manager` builds a whole pyarrow Table before ingesting. Passing a `RecordBatchReader` streams the data instead. In my SQL Server test on 6M rows, peak memory fell from 1,612 MB to about 300 MB ([#4713](https://github.com/dlt-hub/dlt/issues/4713), proposed).
+**Memory limits in dlt's SQL Server loader.** A dlt user's large tables were killed for running out of memory (exit 137) on an 8 GB container ([dlt #3915](https://github.com/dlt-hub/dlt/issues/3915)). My [merged fix, #3947](https://github.com/dlt-hub/dlt/pull/3947), loads Parquet row groups one at a time. Later measurements found the deeper cause: `adbc_driver_manager` builds a whole pyarrow Table before ingesting. Passing a `RecordBatchReader` streams the data instead. In my SQL Server test on 6M rows, peak memory fell from 1,612 MB to about 300 MB ([#4713](https://github.com/dlt-hub/dlt/issues/4713)). My [stream fix, #4739](https://github.com/dlt-hub/dlt/pull/4739), was merged on 10 December 2026.
 
 **Correct query results in VictoriaMetrics.** [#10974](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/10974) stops PromQL `integrate()` from adding area past the last sample of a series.
 
@@ -24,10 +24,11 @@ Founding AI Engineer at Sylox, based in Pune, India. I build AI applications and
 
 ## Open source
 
-[15 merged pull requests in 9 repositories outside my account](https://github.com/search?q=author%3Awtfashwin+is%3Apr+is%3Amerged+-user%3Awtfashwin&type=pullrequests) (GitHub search, 5 December 2026). A selection:
+[16 merged pull requests in 9 repositories outside my account](https://github.com/search?q=author%3Awtfashwin+is%3Apr+is%3Amerged+-user%3Awtfashwin&type=pullrequests) (GitHub search, 12 December 2026). A selection:
 
 | Project | Merged change |
 | --- | --- |
+| [dlt #4739](https://github.com/dlt-hub/dlt/pull/4739) | Stream Parquet batches into ADBC loads so memory stays flat whatever the row-group layout. |
 | [dlt #3947](https://github.com/dlt-hub/dlt/pull/3947) | Ingest Parquet row groups one at a time to bound SQL Server ADBC memory. |
 | [VictoriaMetrics #10974](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/10974) | Stop PromQL `integrate()` from extrapolating past the end of a series. |
 | [Prefect #22035](https://github.com/PrefectHQ/prefect/pull/22035) | Let Azure Blob result storage overwrite cached results on reruns. |

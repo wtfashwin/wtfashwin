@@ -2,12 +2,12 @@
 
 I work on the machinery around AI and data systems: storage, execution, permissions, monitoring, and recovery. My upstream changes address memory exhaustion, misleading calculations, unsafe defaults, compatibility, and user-facing failures.
 
-Public GitHub search checked October 8, 2026. This is a record of visible activity under `wtfashwin`, not a guaranteed lifetime census. Repeated submissions count as separate PRs.
+Public GitHub search checked October 8, 2026. The merged count and the accepted-changes table were refreshed December 12, 2026; the other counts below still date from October 8. This is a record of visible activity under `wtfashwin`, not a guaranteed lifetime census. Repeated submissions count as separate PRs.
 
 | Public activity | Count |
 | --- | --- |
 | Upstream pull requests | 30 across 15 repositories |
-| Merged | 11 |
+| Merged | 16 |
 | Open | 2 |
 | Closed without merging | 17 |
 | Issues opened outside my account | 5 |
@@ -19,6 +19,11 @@ The merged changes are the strongest evidence of accepted engineering work.
 
 | Project | Pull request |
 | --- | --- |
+| dlt-hub/dlt | [#4739 — fix(destinations): stream parquet files to adbc_ingest to bound memory](https://github.com/dlt-hub/dlt/pull/4739) |
+| talosprotocol/talos-sdk-py | [#5 — ci: restore standalone SDK lint and test setup](https://github.com/talosprotocol/talos-sdk-py/pull/5) |
+| talosprotocol/talos-sdk-py | [#3 — fix: accept unspaced SSE fields and skip empty data](https://github.com/talosprotocol/talos-sdk-py/pull/3) |
+| Andyy0007/insta-collab-expensse-tracker | [#2 — feat: CSV export, sortable table, and accessibility](https://github.com/Andyy0007/insta-collab-expensse-tracker/pull/2) |
+| Andyy0007/insta-collab-expensse-tracker | [#1 — fix: favicon 404, friendly auth/429 errors, and dead demo-row actions](https://github.com/Andyy0007/insta-collab-expensse-tracker/pull/1) |
 | langfuse/langfuse-python | [#1664 — fix(deps): support wrapt 2.x (closes #1561)](https://github.com/langfuse/langfuse-python/pull/1664) |
 | unslothai/unsloth | [#5651 — studio/chat: hide non-matching threads in chat search (#5572)](https://github.com/unslothai/unsloth/pull/5651) |
 | PrefectHQ/prefect | [#22035 — Fix Azure blob result storage to overwrite on rewrite (#19411)](https://github.com/PrefectHQ/prefect/pull/22035) |
